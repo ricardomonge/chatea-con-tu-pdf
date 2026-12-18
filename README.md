@@ -2,6 +2,22 @@
 
 Tele-taller de Introducción al desarrollo de aplicaciones con LLM · IMFE, Universidad de Las Américas · Dr. Ricardo Monge R. · 19 de diciembre de 2026
 
+## Materiales y accesos al taller
+
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ricardomonge/chatea-con-tu-pdf/blob/main/Taller_LLM_RAG_Colab.ipynb)
+[![Descargar PDF](https://img.shields.io/badge/Descargar-PDF%20de%20ejemplo-red?logo=adobeacrobatreader)](https://github.com/ricardomonge/chatea-con-tu-pdf/raw/refs/heads/main/Apuntes_LLM_ejemplo.pdf)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Probar%20aplicación-FF4B4B?logo=streamlit)](https://taller-llm-udla.streamlit.app)
+
+### Instrucciones para participantes
+
+1. Descarga el PDF de ejemplo.
+2. Abre el notebook en Google Colab y guarda una copia en tu Drive.
+3. Configura tu propia clave de OpenAI en los secretos de Colab.
+4. Ejecuta las celdas siguiendo las instrucciones del notebook.
+5. Prueba la aplicación web utilizando la contraseña entregada durante el taller.
+
+> La ejecución del notebook requiere una clave personal de la API de OpenAI y puede generar costos asociados a su uso.
+
 La app lee texto seleccionable, separa cada página en fragmentos de hasta 1.000 caracteres con 200 de solapamiento y normaliza los embeddings. NumPy calcula la similitud coseno y el modelo recibe los cuatro fragmentos más cercanos o todos si hay menos. Una cita debe cotejarse con la página original. Una similitud alta por sí sola no demuestra que el texto responda a la pregunta.
 
 ## Publicación en Streamlit Community Cloud
